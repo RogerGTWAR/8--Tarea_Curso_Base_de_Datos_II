@@ -1,0 +1,294 @@
+/* RESET BÁSICO */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  display: flex;
+  background-color: #fff;
+}
+
+/* SIDEBAR (MENÚ LATERAL) */
+.sidebar {
+  width: 228px;
+  background: linear-gradient(to bottom, #e0f7fa, #fff);
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 30px 10px 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.2);
+  overflow-y: hidden;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #004d40;
+  margin-bottom: 40px;
+}
+
+.menu-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-section {
+  width: 100%;
+  margin-bottom: 30px;
+}
+
+.menu-button,
+.submenu-link {
+  background-color: #b2dfdb;
+  color: #004d40;
+  font-weight: bold;
+  font-size: 16px;
+  width: 180px;
+  height: 50px;
+  border: none;
+  border-radius: 10px;
+  text-align: center;
+  transition: background-color 0.3s, transform 0.3s;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 15px 20px;
+  text-decoration: none;
+}
+
+.menu-button:hover,
+.submenu-link:hover {
+  background-color: #80cbc4;
+  transform: scale(1.05);
+}
+
+/* SUBMENÚS */
+.submenu {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+}
+
+.submenu a {
+  background-color: #fff;
+  color: #004d40;
+  text-decoration: none;
+  font-size: 15px;
+  width: 180px;
+  height: 40px;
+  margin: 0 0 10px 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s, transform 0.3s;
+}
+
+.submenu a:hover {
+  background-color: #e0f2f1;
+  transform: scale(1.03);
+}
+
+/* CONTENIDO PRINCIPAL */
+.main-content {
+  margin-left: 252px;
+  flex-grow: 1;
+  background-color: #fff;
+  color: #222;
+}
+
+.main-content h2 {
+  color: #004466;
+  font-size: 28px;
+}
+
+.main-content p {
+  font-size: 18px;
+  color: #444;
+}
+
+/* SECCIONES */
+section {
+  margin-bottom: 0;
+}
+
+.inicio-scroll-section {
+  height: 1000px;
+  background: linear-gradient(to bottom right, #e0f7fa, #fff);
+  display: flex;
+  flex-direction: column;
+}
+
+.biseccion-scroll-section {
+  height: 1000px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+/* TÍTULO DE SECCIÓN */
+.titulo-metodo {
+  background-color: #d6f5d6;
+  height: 50px;
+  line-height: 50px;
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #000;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.contenido-scroll {
+  flex-grow: 1;
+  padding: 40px 20px;
+}
+
+/* FORMULARIOS */
+.form-row {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.form-group label {
+  font-weight: bold;
+  margin-bottom: 6px;
+  padding: 3px 8px;
+}
+
+.form-group input {
+  padding: 6px 10px;
+  width: 100px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+}
+
+/* BOTONES */
+.botones-biseccion {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.botones-biseccion button,
+button[type="submit"] {
+  background-color: #d6f5d6;
+  color: #003366;
+  padding: 10px 30px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+.botones-biseccion button:hover,
+button[type="submit"]:hover {
+  background-color: #b2eab2;
+}
+
+
+
+/* ANIMACIONES */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* PIE DE PÁGINA */
+footer {
+  background-color: #004d40;
+  text-align: center;
+  padding: 20px 10px;
+  font-size: 16px;
+  margin-top: 50px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+footer p {
+  margin: 5px 0;
+  color: #fff !important;
+}
+
+footer p:last-child {
+  font-size: 14px;
+}
+
+/* GRÁFICA */
+.grafica-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: white;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 1200px;
+  margin: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.grafica-container h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.selector {
+  margin-bottom: 20px;
+  font-size: 16px;
+}
+
+.selector label {
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+.selector select {
+  padding: 5px 10px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* IFRAME */
+iframe {
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  width: 100%;
+  height: 500px;
+}
+.contenedor-descargas {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 200px; /* Esto separa el iframe de los botones de descarga */
+}
